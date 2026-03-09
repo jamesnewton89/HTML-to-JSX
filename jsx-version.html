@@ -72,6 +72,17 @@
                     'Maximum context windows',
                 ],
                 buttonText: 'Get Pro',
+                buttonVariant: 'prima',
+            };
+            const jamesPlan = {
+                title: 'James',
+                price: '$1,000,000/mo.',
+                includesText: 'Everything in Pro, plus:',
+                features: [
+                    'Extended limits on Agent',
+                    'Unlimited Tab completions',
+                ],
+                buttonText: 'Get James',
                 buttonVariant: 'primary',
             };
 
@@ -84,6 +95,7 @@
                         {/* This is the same as writing: title="Hobby" price="Free" includesText="Includes:" etc. */}
                         <PricingCard {...hobbyPlan} />
                         <PricingCard {...proPlan} />
+                        <PricingCard {...jamesPlan} />
                     </div>
                 </>
             );
